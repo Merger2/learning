@@ -1,0 +1,101 @@
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Survey Form</title>
+    </head>
+    <body>
+        <header>
+            <h1 id="title">freeCodeCamp Survey Form</h1>
+            <p id="description">Thank you for taking the time to help us improve the platform</p>
+        </header>
+        <main>
+            <form action="https://hotel-feedback.freecodecamp.org" method="POST" id="survey-form">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name" id="name-label">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Merger" required size="20">
+                    <br>
+
+                    <label for="email" id="email-label">Email</label>
+                    <input type="email" id="email" name="email" placeholder="merger@gmail.com" required>
+                    <br>
+
+                    <label for="age" id="number-label">Age (optional)</label>
+                    <input type="number" id="number" name="age" placeholder="Enter your age" min="18" max="100">
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Survey Questions</legend>
+
+                    <label for="dropdown">How did you hear about freeCodeCamp?</label>
+                    <select id="dropdown" name="source">
+                        <option value="youtube">YouTube</option>
+                        <option value="social-media">Social Media</option>
+                        <option value="friend">Friend</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <br>
+
+                    <p>How would you rate your experience?</p>
+
+                    <input type="radio" id="excellent" name="experience" value="excellent">
+                    <label for="excellent">Excellent</label>
+                    <br>
+
+                    <input type="radio" id="good" name="experience" value="good">
+                    <label for="good">Good</label>
+                    <br>
+
+                    <input type="radio" id="average" name="experience" value="average">
+                    <label for="average">Average</label>
+                    <br>
+
+                    <input type="radio" id="poor" name="experience" value="poor">
+                    <label for="poor">Poor</label>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Learning Preferences</legend>
+
+                    <p>Which topics are you interested in? (Select all that apply)</p>
+
+                    <input type="checkbox" id="html" name="topics" value="html">
+                    <label for="html">HTML</label>
+                    <br>
+
+                    <input type="checkbox" id="css" name="topics" value="css">
+                    <label for="css">CSS</label>
+                    <br>
+
+                    <input type="checkbox" id="javascript" name="topics" value="javascript">
+                    <label for="javascript">JavaScript</label>
+                    <br>
+
+                    <input type="checkbox" id="python" name="topics" value="python">
+                    <label for="python">Python</label>
+                    <br>
+
+                    <input type="checkbox" id="backend" name="topics" value="backend">
+                    <label for="backend">Backend Development</label>
+                    <br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Comments</legend>
+
+                    <label for="comments">Do you have any suggestions for us?</label>
+                    <br>
+                    <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Write your suggestions here..."></textarea>
+                </fieldset>
+
+                <button type="submit" id="submit">Submit Survey</button>
+            </form>
+        </main>
+    </body>
+</html>
